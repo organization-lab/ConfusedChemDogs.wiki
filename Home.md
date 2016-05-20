@@ -1,6 +1,6 @@
 # ConfusedChemDog
 
-A web project based on Django.
+A web project based on Django 1.9
 
 Author: [Organization Laboratory](https://github.com/organization-lab/)
 
